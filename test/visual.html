@@ -398,8 +398,7 @@ group SimpleTransform(source src : Patient, target tgt : Patient) {
   src.id as id -> tgt.id = id "copyId"
   src.name as n where n.use = 'official' -> tgt.displayName = n
   src.gender as g -> tgt.genderCode = translate(g, '#GenderMap', 'code')
-}</textarea
-        >
+}</textarea>
         <button onclick="highlightFml()">Highlight</button>
         <div id="output"></div>
       </div>
